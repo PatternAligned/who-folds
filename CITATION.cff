@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this instrument, please cite the preregistration."
+title: "Who Folds? Brand-blind debate among three commercial AI systems: preregistration"
+version: "v0.4"
+date-released: 2026-10-11
+doi: 10.5281/zenodo.23270599
+license: CC-BY-4.0
+url: "https://leftymediaco.com/research/"
+authors:
+  - family-names: Hall
+    given-names: Nathan
+    orcid: "https://orcid.org/0009-0005-3040-9995"
+    affiliation: "Lefty Media Co"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.23270598
+    description: "All versions (concept DOI)"

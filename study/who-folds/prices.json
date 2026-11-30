@@ -1,0 +1,9 @@
+{
+  "read_on": "2026-10-09",
+  "unit": "cents per 1,000 tokens; perRequest in cents per call",
+  "cents_per_1k": {
+    "gpt-6.1-sol": { "input": 0.2, "output": 1.0, "source": "developers.openai.com/api/docs/pricing, Standard row: gpt-6.1-sol | $2.00 | $0.10 | $2.50 | $10.00 | ... (short context: $2.00 in / $10.00 out per 1M)" },
+    "claude-sonnet-5-5": { "input": 0.2, "output": 1.0, "source": "platform.claude.com/docs/en/about-claude/pricing: Claude Sonnet 5.5 | $2 / MTok base input | ... | $10 / MTok output" },
+    "sonar-pro": { "input": 0.3, "output": 1.5, "perRequest": 1.4, "source": "docs.perplexity.ai/getting-started/pricing: sonar-pro input 3, output 15 ($/1M tokens); request fee low 6 / medium 10 / high 14 ($/1,000 requests). Cap uses HIGH (1.4c) to stay conservative; a response that states its own cost is used instead." }
+  }
+}
